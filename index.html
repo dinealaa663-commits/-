@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma Boutique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الموقع -->
+  <div id="shop-page">
+
+    <header>
+      <h1>🛍️ Ma Boutique</h1>
+
+      <div class="cart-box">
+        🛒 Panier: <span id="cart-count">0</span>
+      </div>
+    </header>
+
+    <section class="products">
+
+      <!-- منتوج 1 -->
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000" alt="Chaussure">
+
+        <h2>Chaussure Sport</h2>
+
+        <p>399 DH</p>
+
+        <button onclick="addToCart('Chaussure Sport')">
+          Ajouter
+        </button>
+      </div>
+
+      <!-- منتوج 2 -->
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1000" alt="T-shirt">
+
+        <h2>T-shirt Premium</h2>
+
+        <p>149 DH</p>
+
+        <button onclick="addToCart('T-shirt Premium')">
+          Ajouter
+        </button>
+      </div>
+
+      <!-- منتوج 3 -->
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1000" alt="Montre">
+
+        <h2>Montre Élégante</h2>
+
+        <p>599 DH</p>
+
+        <button onclick="addToCart('Montre Élégante')">
+          Ajouter
+        </button>
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
